@@ -1,0 +1,16 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/.env
+
+# Uploads (optional – decide if you want these in git)
+backend/uploads/
+
+# OS / Editor
+.vscode/
+.DS_Store
